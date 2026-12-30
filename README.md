@@ -112,7 +112,6 @@ For a poll interval of 1,024 seconds, the stale trigger fires when the sync age 
 
 - Requires English w32tm output.
 - Local registry settings may differ from effective Group Policy settings.
-- PDC emulator role detection relies on local WMI and has not been validated during a live FSMO transfer.
 - Synchronization type validation should be enabled according to the Active Directory architecture.
 
 ## Screenshots
