@@ -127,7 +127,7 @@ For a poll interval of 1,024 seconds, the stale trigger fires when the sync age 
 
 ## Updates and support
 
-For the latest template and documentation, visit [zabbix-active-directory-ntp-template](https://github.com/soroushmhd/zabbix-active-directory-ntp-template).
+For the latest template and documentation, visit [zabbix-active-directory-time-sync-template](https://github.com/soroushmhd/zabbix-active-directory-time-sync-template).
 
 ## Author
 
