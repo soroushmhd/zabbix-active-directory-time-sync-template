@@ -26,7 +26,7 @@ Monitor Windows Time (W32Time) on Active Directory domain controllers with Zabbi
    zabbix_agent2.exe -c "C:\Program Files\Zabbix Agent 2\zabbix_agent2.conf" -t windows.time.status
    ```
 
-3. In **Data collection → Templates**, import `template_active_directory_ntp.yaml`. Check for duplicate item keys or W32Time alerts in existing templates before linking this template to each DC.
+3. In **Data collection → Templates**, import `template_ad_time_sync.yaml`. Check for duplicate item keys or W32Time alerts in existing templates before linking this template to each DC.
 4. In **Monitoring → Latest data**, verify that **Status parsing valid** is **Valid** and compare **Current time source** with `w32tm.exe /query /source`. Allow up to 15 minutes for the first registry samples. The calculated health item needs input data before it can return a result.
 
 ## Host dashboard
